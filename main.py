@@ -21,7 +21,7 @@ import database as db
 # ----------------------------------------------------------------------------
 # КОНФИГУРАЦИЯ
 # ----------------------------------------------------------------------------
-BOT_TOKEN = "9131798644:AAFLAB967Eg_bnjvTe4Z-IrqFxwfKqRhR2I"  # ← ВСТАВЬТЕ ВАШ ТОКЕН
+BOT_TOKEN = "9210511254:AAE7_MUWeu5Uj3Zn5SL6WpX4h4YliV0O6PU"  # ← ВСТАВЬТЕ ВАШ ТОКЕН
 GUARANTOR_USERNAME = "@fank_L16"          # без @ ← СЮДА ВАШ ЮЗ КУДА БУДЕТ ПОДАРОК ОТПРАВЛЯТЬСЯ
 GUARANTOR_MENTION = f"@{GUARANTOR_USERNAME}"
 GUARANTOR_GIFT_DEEPLINK = f"tg://send_gift?to=@{GUARANTOR_USERNAME}"
